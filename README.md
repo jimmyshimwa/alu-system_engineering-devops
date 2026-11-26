@@ -27,3 +27,12 @@ Scripts for working with a web server (nginx).
 - `3-redirection`: Bash script that configures nginx so /redirect_me returns
   a 301 redirect.
 - `4-not_found_page_404`: Bash script that configures a custom 404 page.
+
+## load_balancer
+
+Scripts for a redundant web stack.
+
+- `0-custom_http_response_header`: Bash script that configures nginx with a
+  custom X-Served-By header holding the hostname of the server.
+- `1-install_load_balancer`: Bash script that installs HAProxy and sends
+  traffic to web-01 and web-02 with a roundrobin algorithm.
