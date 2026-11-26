@@ -16,3 +16,14 @@ Scripts and configuration for working with SSH keys and servers.
 ## Author
 
 Jimmy Shimwa
+
+## web_server
+
+Scripts for working with a web server (nginx).
+
+- `0-transfer_file`: Bash script that copies a file to a server with scp.
+- `1-install_nginx_web_server`: Bash script that installs nginx and serves a
+  page containing Holberton School.
+- `3-redirection`: Bash script that configures nginx so /redirect_me returns
+  a 301 redirect.
+- `4-not_found_page_404`: Bash script that configures a custom 404 page.
